@@ -2,11 +2,9 @@
 
 O **Gerador de Certificados Online** é uma API RESTful desenvolvida em .NET que automatiza a criação, o processamento assíncrono e o envio de certificados de cursos. O sistema permite o cadastramento de alunos, a geração individual de certificados em PDF e a compactação em lote no formato ZIP para download fácil e rápido.
 
-<details>
-  <summary>🎬 Demonstração</summary>
+## 🎬 Demonstração
 
-  ![Demonstração da aplicação](gif/overview.gif)
-</details>
+![Demonstração da aplicação](gif/overview.gif)
 
 ---
 
